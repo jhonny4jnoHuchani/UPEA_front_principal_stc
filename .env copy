@@ -1,0 +1,29 @@
+#=======================================
+#    CLAVE ENCRYPTACION
+
+    VITE_APP_ENCRYPT = "UniversidadPublicaDeElAlto"
+    VITE_APP_API_TOKEN=fa488be0b12f0747d0f275afde2d78b1202ce84e3ace8b48f5dc2ccb991b476b
+# ======================================
+# ======================================
+#   LINK DE LA API-REST
+
+    VITE_APP_ROOT_API = https://serviciopagina.upea.bo
+# ======================================
+
+# ======================================
+#   LINK DEL ADMINISTRADOR PARA LAS PAGINAS WEB
+
+    VITE_APP_ADMIN_API = http://administracionpaginas.upea.edu.bo/login
+# ======================================
+
+# ======================================
+#   UPEA : UNIVERSIDAD PÚBLICA DE EL ALTO
+
+   VITE_APP_ID_INSTITUCION = 1
+   VITE_APP_ID_CARRERA = 0
+   VITE_APP_ANIVERSARIO_UNIVERSIDAD = 25
+
+# ======================================
+
+
+    
